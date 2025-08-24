@@ -1,0 +1,6 @@
+[submodule "FrontEnd"]
+	path = FrontEnd
+	url = https://github.com/bootstoob/IdeaCrea-Angular---Front-End.git
+[submodule "BackEnd"]
+	path = BackEnd
+	url = https://github.com/bootstoob/IdeaCrea-Laravel---Back-End.git
